@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Laura Truyol 👋
 
-<!--
-**Laura-Truyol/Laura-Truyol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Sistemas** en la Universidad de la Costa (CUC), actualmente cursando cuarto semestre.
 
-Here are some ideas to get you started:
+- 🎨 Me interesa el diseño **UX/UI** y la creación de experiencias digitales útiles y accesibles.
+- 🌱 Estoy en formación y aprendiendo nuevas herramientas y conocimientos cada día.
+- 🎓 Universidad de la Costa — CUC
+- 📧 Puedes escribirme a [ltruyolc@cuc.edu.co](mailto:ltruyolc@cuc.edu.co)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Intereses
+
+- Diseño UX/UI
+- Diseño de interfaces
+- Experiencia de usuario
+- Ingeniería de sistemas
+
+## Actualmente
+
+Fortaleciendo mi formación académica y explorando cómo combinar el desarrollo de sistemas con el diseño centrado en las personas.
